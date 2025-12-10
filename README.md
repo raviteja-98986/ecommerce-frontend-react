@@ -1,16 +1,4 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<img width="1389" height="766" alt="Screenshot 2025-12-11 020440" src="https://github.com/user-attachments/assets/7d3a5537-a5fa-4591-8ceb-bf9b83807910" />
+<img width="1899" height="913" alt="Screenshot 2025-12-11 020422" src="https://github.com/user-attachments/assets/f853f511-a36a-4f7d-9e6b-8cd5454916e9" />
+<img width="1905" height="870" alt="Screenshot 2025-12-11 020511" src="https://github.com/user-attachments/assets/0cabe298-ebb5-412e-91bd-4a68eaa3960d" />
+This project is a modern React-based ecommerce interface designed to deliver a clean, responsive, and dynamic user experience ✨. It features reusable components, category-wise product rendering, and efficient state management to ensure smooth UI behavior ⚙️. The application demonstrates strong fundamentals in component structuring, props handling, and JSX best practices while maintaining an elegant visual layout 🎨. With a modular architecture and scalable code design, this project reflects my growing expertise in frontend development and my ability to build real-world, production-ready interfaces 🚀. I will continue enhancing the project by adding more features, improving UI elements, and optimizing performance as I progress in my development journey 🔧📈.
